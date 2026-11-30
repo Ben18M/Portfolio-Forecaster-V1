@@ -1,14 +1,11 @@
-# Portfolio Forecaster - Full Stock Name Search
+# Portfolio Forecaster
 
 A clean, modular Python tool for historical portfolio analytics and Monte Carlo
 portfolio forecasting. Users can enter tickers, current positions, an initial
 investment amount, monthly contributions, a forecast horizon, and optional
 economic scenarios.
 
-This copy is the **Full Stock Name Search** version of the Alternative
-Factor-Aware Engine. Instead of copying ticker symbols or ISINs, users can type
-ordinary names such as `Apple`, `Amazon`, `Vanguard S&P 500 ETF`, or `Germany
-government bond`. The dashboard searches Yahoo Finance, lets the user choose
+The dashboard searches Yahoo Finance, lets the user choose
 the correct exchange listing, displays the Yahoo ticker and ISIN when
 available, and sends the selected ticker into the same forecasting engine.
 
